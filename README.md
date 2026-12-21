@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/alvinmorteunoffcoder/punch/releases/latest/download/PUNCH-Setup.exe">
-    <img src="https://img.shields.io/badge/Free%20Download-PUNCH%20v1.0.13%20(.exe)-007BFF?style=for-the-badge&logo=windows" alt="Free Download PUNCH v1.0.13" />
+    <img src="https://img.shields.io/badge/Free%20Download-PUNCH%20v1.0.12%20(.exe)-007BFF?style=for-the-badge&logo=windows" alt="Free Download PUNCH v1.0.12" />
   </a>
 </p>
 
@@ -33,7 +33,7 @@ Downloading large public Google Drive folders in a browser splits archives into 
 
 ## Quick Start
 
-1. Visit **[thepunch.in](https://thepunch.in)** or get **[Free Download (PUNCH-Setup.exe v1.0.13)](https://github.com/alvinmorteunoffcoder/punch/releases/latest/download/PUNCH-Setup.exe)**.
+1. Visit **[thepunch.in](https://thepunch.in)** or get **[Free Download (PUNCH-Setup.exe v1.0.12)](https://github.com/alvinmorteunoffcoder/punch/releases/latest/download/PUNCH-Setup.exe)**.
 2. Paste any public Google Drive folder link (*"Anyone with the link"*) and click **Scan Drive**.
 3. Pick your local **Save Folder** via **Browse...**
 4. Optionally click **Filter (Both)** to skip duplicates or files already on disk.
