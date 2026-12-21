@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Guide & FAQ
+    url: https://thepunch.in/docs
+    about: Quick start help, Windows SmartScreen guide, and licensing FAQ
+  - name: Direct Support Email
+    url: mailto:support@thepunch.in
+    about: Account, product key, or billing support
