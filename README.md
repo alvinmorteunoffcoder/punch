@@ -56,7 +56,7 @@ Google Drive's web interface compresses large shared folders into multiple **2 G
 - **Smart Deduplication & Local Skip**: Automatically detects Drive duplicates (`IMG (1).jpg`, `Copy of ...`) and compares against files already present on disk.
 - **Workspace & Disconnect Protection**: Automatic 15s stall detection and Windows notifications on network drops or completion.
 - **Free Download Manager (FDM) Bridge**: One-click **Copy Links** or **Save (.txt)** for filtered files into FDM.
-- **Signed & Verifiable**: Every release ships with DigiCert SHA-256 timestamping, Authenticode integrity checks, and published [`SHA256SUMS.txt`](https://github.com/alvinmorteunoffcoder/punch/releases/latest/download/SHA256SUMS.txt).
+- **Signed & Verifiable**: Every release ships with DigiCert SHA-256 timestamping and published [`SHA256SUMS.txt`](https://github.com/alvinmorteunoffcoder/punch/releases/latest/download/SHA256SUMS.txt).
 
 <p align="center">
   <img src="docs/punch-ready.png" alt="PUNCH clean dark desktop workspace on Windows 11" width="840" />
@@ -77,13 +77,6 @@ Google Drive's web interface compresses large shared folders into multiple **2 G
 Get-FileHash PUNCH-Setup.exe -Algorithm SHA256
 ```
 Compare the output against [`SHA256SUMS.txt`](https://github.com/alvinmorteunoffcoder/punch/releases/latest/download/SHA256SUMS.txt) on the [Latest Release](https://github.com/alvinmorteunoffcoder/punch/releases/latest).
-
----
-
-## Changelog & Feedback
-
-- **Full Release Notes**: See [CHANGELOG.md](CHANGELOG.md) or [GitHub Releases](https://github.com/alvinmorteunoffcoder/punch/releases).
-- **Bug Reports & Feature Requests**: Open an [Issue](https://github.com/alvinmorteunoffcoder/punch/issues/new/choose) on GitHub or contact [support@thepunch.in](mailto:support@thepunch.in).
 
 ---
 
